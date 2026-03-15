@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dubai Luxury Real Estate - Voice AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Akoni <span>Real Estate</span></div>
+            <h1>Premium Voice Assistant</h1>
+            <p>Speak to our AI expert about Dubai property investments.</p>
+        </header>
+
+        <main>
+            <div class="voice-container">
+                <div id="visualizer" class="visualizer">
+                    <div class="circle pulse"></div>
+                    <div class="icon-mic">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" y1="19" x2="12" y2="23"></line>
+                            <line x1="8" y1="23" x2="16" y2="23"></line>
+                        </svg>
+                    </div>
+                </div>
+                <div class="status-box">
+                    <p id="status-text">Click the button below to start</p>
+                </div>
+            </div>
+
+            <div class="chat-display" id="chat-display">
+                <!-- User and AI text will appear here -->
+            </div>
+
+            <div class="controls">
+                <button id="record-btn" class="btn primary">Start Talking</button>
+            </div>
+
+            <div class="vad-toggle-container">
+                <label class="switch">
+                    <input type="checkbox" id="vad-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span>Hands-free Mode</span>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Akoni Real Estate. Powered by Groq & Akoni AI.</p>
+        </footer>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
